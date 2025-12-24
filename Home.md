@@ -1,1 +1,1 @@
-Welcome to the MaaStarResonance wiki!
+请参考：[新手上路](新手上路)
